@@ -1,2 +1,2 @@
 # Shopivo
-A EcommerceApp
+A Ai Ecommerce App
