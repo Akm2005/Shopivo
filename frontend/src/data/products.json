@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "name": "Everyday Ceramic Mug",
+    "category": "Home & Living",
+    "price": 24,
+    "rating": 4.9,
+    "reviews": 128,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=85",
+    "color": "from-orange-100 to-amber-50",
+    "badge": "Bestseller",
+    "stock": 34
+  },
+  {
+    "id": 2,
+    "name": "Sculpted Table Lamp",
+    "category": "Home & Living",
+    "price": 89,
+    "previousPrice": 110,
+    "rating": 4.8,
+    "reviews": 86,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=85",
+    "color": "from-stone-200 to-stone-100",
+    "badge": "Sale",
+    "stock": 12
+  },
+  {
+    "id": 3,
+    "name": "Canvas Weekend Tote",
+    "category": "Accessories",
+    "price": 48,
+    "rating": 4.7,
+    "reviews": 54,
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=85",
+    "color": "from-lime-100 to-green-50",
+    "stock": 21
+  },
+  {
+    "id": 4,
+    "name": "Soft Knit Throw",
+    "category": "Home & Living",
+    "price": 76,
+    "rating": 5.0,
+    "reviews": 42,
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85",
+    "color": "from-rose-100 to-orange-50",
+    "stock": 8
+  },
+  {
+    "id": 5,
+    "name": "Daily Ritual Bottle",
+    "category": "Accessories",
+    "price": 32,
+    "rating": 4.8,
+    "reviews": 97,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=85",
+    "color": "from-sky-100 to-blue-50",
+    "badge": "New",
+    "stock": 49
+  },
+  {
+    "id": 6,
+    "name": "Sunday Market Bowl",
+    "category": "Kitchen",
+    "price": 36,
+    "rating": 4.9,
+    "reviews": 63,
+    "image": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=800&q=85",
+    "color": "from-yellow-100 to-amber-50",
+    "stock": 17
+  },
+  {
+    "id": 7,
+    "name": "Amber Glass Candle",
+    "category": "Home & Living",
+    "price": 28,
+    "rating": 4.6,
+    "reviews": 39,
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=85",
+    "color": "from-orange-100 to-yellow-50",
+    "stock": 26
+  },
+  {
+    "id": 8,
+    "name": "Minimal Desk Clock",
+    "category": "Accessories",
+    "price": 54,
+    "rating": 4.8,
+    "reviews": 31,
+    "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=800&q=85",
+    "color": "from-violet-100 to-purple-50",
+    "stock": 5
+  }
+]

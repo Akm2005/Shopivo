@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Olivia Rhye", "email": "olivia@example.com", "orders": 8, "spent": 642, "joined": "Oct 12, 2026" },
+  { "id": 2, "name": "Phoenix Baker", "email": "phoenix@example.com", "orders": 5, "spent": 408, "joined": "Oct 08, 2026" },
+  { "id": 3, "name": "Lana Steiner", "email": "lana@example.com", "orders": 12, "spent": 1284, "joined": "Sep 21, 2026" },
+  { "id": 4, "name": "Demi Wilkinson", "email": "demi@example.com", "orders": 3, "spent": 196, "joined": "Sep 18, 2026" },
+  { "id": 5, "name": "Candice Wu", "email": "candice@example.com", "orders": 6, "spent": 574, "joined": "Aug 30, 2026" },
+  { "id": 6, "name": "Natali Craig", "email": "natali@example.com", "orders": 4, "spent": 318, "joined": "Aug 22, 2026" }
+]
